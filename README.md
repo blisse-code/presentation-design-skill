@@ -1,5 +1,7 @@
 # Presentation Design Skill for Claude Code
 
+> **Now part of [Kosha](https://github.com/blisse-code/kosha)**, a collection of agent skills for running real design projects with AI. This repo stays the home of `presentation-design`, and Kosha ships a pinned copy of it. Install just this skill with `npx kosha-skills add presentation-design`, or the whole collection with `npx kosha-skills add --all`.
+
 A Claude Code skill and design specification that generates editorially-crafted presentation slides — distinctive, asymmetric, typographically sophisticated layouts that break from AI-generated sameness.
 
 ## The Problem
